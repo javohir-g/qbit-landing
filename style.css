@@ -416,7 +416,8 @@ dl.rows dd { grid-column: 1; color: var(--paper); font: 500 var(--f-h4)/1.2 var(
 .flip .pin { padding: 18vw var(--pad) 14vw; text-align: left; }
 .flip-top { font-size: var(--f-lab); letter-spacing: .05em; color: var(--mute); }
 .flip-kicker { font-size: var(--f-h5); margin-top: 8vw; }
-.flip-word { font: 500 22vw/.84 var(--display); letter-spacing: -.055em; white-space: nowrap; margin: .06em 0 0 -.04em; }
+.flip-word { --em: 4.42; font: 500 min(22vw, calc((100vw - 2 * var(--pad)) / var(--em)))/.84 var(--display); letter-spacing: -.055em; white-space: nowrap; margin: .06em 0 0 -.04em; }      /* --em: the length of the longest word, so that it stays in the column */
+:lang(en) .flip-word { --em: 4.65; }
 .flip-text { margin-top: 7vw; font: 400 var(--f-b1)/1.2 var(--display); letter-spacing: -.018em; }
 .cine .flip { height: calc(200 * var(--vh)); margin-top: calc(-100 * var(--vh)); }
 .cine .flip .pin { overflow: visible; }

@@ -1,6 +1,7 @@
 # q.bit: лендинг
 
-Страница https://qbits.uz (GitHub Pages, ветка `gh-pages`). Редактор живёт отдельно: репозиторий `qbit-ide`, https://ide.qbits.uz.
+Сайт https://qbitedu.uz (GitHub Pages, ветка `gh-pages`). Пока домен не включён, он открывается на https://javohir-g.github.io/qbit-landing/.
+Редактор живёт отдельно, в репозитории `qbit-ide`.
 
 Здесь только готовый сайт. Исходники лежат в папке проекта `landing/v6`, сюда их складывает `python tools/publish.py <эта папка>`.
-`landing/` хранит старые адреса: они переводят на новые. `CNAME` задаёт домен.
+`landing/` хранит старые адреса: они переводят на новые.
